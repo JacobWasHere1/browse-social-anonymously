@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Use TanStack Start file routes and semantic CSS tokens for Social Incognito, preserving SSR compatibility.
+- Keep demo content, profile-link validation, and browser persistence in src/lib/social.ts to allow replacing local bookmarks with stored data later.
+- Clearly distinguish sample content from live social content; never simulate successful authentication or imply external platform anonymity.
